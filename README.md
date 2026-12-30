@@ -7,7 +7,7 @@
  `--'/`.    .'  |  `.    .'\`--'    learning to code... [█░░░░░░░░░] 10%
     /   `-./    |    \.-'   \       ────────────────────────────────────────
          _.     |     ._            build         passing (locally)   
-       .'  \  .-▓-.  /  `.          lang          HelloWorld("Print)
+       .'  \  .-▓-.  /  `.          lang          HelloWorld("Print")
      .'     \/▓███▓\/     `.        status        ctrl+c, ctrl+v
     /  .-.  ||█▓░▓█||  .-.  \       while True:
    / .'   \ ||▓█▓█▓|| /   `. \          larp()
